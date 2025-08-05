@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Monitorar Preço</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="popup-container">
+    <h1>Monitorar Preço</h1>
+    
+    <div class="content">
+      <!-- Formulário -->
+      <form id="product-form">
+        <label for="url">URL do Produto</label>
+        <input type="url" id="url" required />
+
+        <label for="target-price">Preço Alvo</label>
+        <input type="number" id="target-price" step="0.01" required />
+
+        <div class="form-actions">
+          <button type="submit">Adicionar</button>
+          <button type="button" id="clear-all">Limpar Tudo</button>
+        </div>
+      </form>
+
+      <!-- Lista de produtos monitorados -->
+      <div class="product-list-container">
+        <h2 class="produtos-monitorados">Produtos monitorados:</h2>
+        <ul id="product-list"></ul>
+      </div>
+    </div>
+
+    <!-- Autenticação e envio de teste -->
+    <h2>Notificações Telegram</h2>
+
+    <!-- Servidor Discord -->
+   <p>🔔 Para receber notificações, <a href="https://discord.gg/Rk62KawvM3" target="_blank" rel="noopener noreferrer">clique aqui para entrar no servidor do Discord</a>.</p>
+
+    <!-- Botão para testar envio -->
+    <button id="test-discord">Testar Discord</button>
+<p id="discord-status"></p>
+
+  </div>
+
+  <script src="scripts/popup.js"></script>
+  <script type="module" src="scripts/popup.js"></script>
+
+</body>
+</html>

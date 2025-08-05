@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Minha Extensão",
+  "version": "1.0",
+  "description": "Extensão exemplo com module no background",
+
+  "background": {
+    "service_worker": "scripts/background.js",
+    "type": "module"
+  },
+
+  "permissions": [
+    "alarms",
+    "storage",
+    "activeTab"
+  ],
+
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
