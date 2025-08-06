@@ -1,3 +1,6 @@
+@import url( 'https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap');
+
 /* Reset básico */
 *,
 *::before,
@@ -5,6 +8,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
 }
 
 /* Estilo geral */
@@ -18,20 +22,30 @@ body {
   margin: 0;
 }
 
+.block {
+  width: 680px;
+  max-width: 90%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
 .popup-container {
   background-color: #fff;
   border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.356);
   padding: 20px;
-  width: 320px;
-  max-width: 100%;
+  width: 420px;
+  max-width: 55%;
 }
 
 h1 {
-  font-size: 1.5rem;
-  margin-bottom: 1rem;
+  font-size: 1.9rem;
+  margin-bottom: 2rem;
   text-align: center;
-  color: #333;
+  color: #173f7a;
+  font-family: 'Funnel Display', sans-serif;
+  font-weight: bold;
 }
 
 form {
@@ -49,7 +63,8 @@ input[type="url"],
 input[type="number"] {
   padding: 0.6rem 0.8rem;
   margin-bottom: 1rem;
-  border: 1px solid #ccc;
+  border: none;
+  border-bottom: 2px solid #ccc;
   border-radius: 4px;
   font-size: 1rem;
   color: #333;
@@ -58,17 +73,18 @@ input[type="number"] {
 
 input[type="url"]:focus,
 input[type="number"]:focus {
-  border-color: #007bff;
+  border-color: #173f7a;
   outline: none;
 }
 
 .form-actions {
   display: flex;
-  justify-content: space-between;
+  justify-content: start;
   margin-bottom: 1rem;
+  gap: 40px;
 }
 
-button {
+/* .add-button {
   padding: 0.6rem 1rem;
   font-size: 0.9rem;
   border: none;
@@ -77,49 +93,57 @@ button {
   transition: background-color 0.3s;
 }
 
-button[type="submit"] {
+.add-button[type="submit"] {
   background-color: #28a745;
   color: white;
 }
 
-button[type="submit"]:hover {
+.add-button[type="submit"]:hover {
   background-color: #218838;
-}
+} */
 
-button[type="button"] {
-  background-color: #dc3545;
-  color: white;
-}
 
-button[type="button"]:hover {
-  background-color: #c82333;
-}
 
 /* Container principal flexível */
 .popup-container .content {
   display: flex;
   gap: 20px; /* espaço entre as colunas */
   align-items: flex-start;
+  margin-bottom: 20px;
 }
 
 /* Lista de produtos - esquerda */
 .product-list-container {
-  flex: 1; /* ocupa espaço proporcional */
+  width: 260px;
   max-width: 45%;
   overflow-y: auto;
   max-height: 250px;
   border: 1px solid #ddd;
   padding: 10px;
-  border-radius: 6px;
-  background-color: #fafafa;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.produtos-monitorados {
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+  color: #333;
+  font-family: 'Funnel Display', sans-serif;
+  text-align: center;
 }
 
 /* Formulário - direita */
 #product-form {
   flex: 1; /* ocupa espaço proporcional */
-  max-width: 50%;
+  width: 100%;
   display: flex;
   flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+  
 }
 
 /* Ajuste na lista para ficar mais legível */
@@ -139,6 +163,12 @@ ul#product-list li {
   word-break: break-word;
 }
 
+.telegram-notification-h2 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #173f7a;
+  font-family: 'Poppins', sans-serif;
+}
 
 #telegram-status {
   margin-top: 1rem;
@@ -166,4 +196,196 @@ ul#product-list li {
   background-color: #0056b3;
 }
 
+.test-notification {
+  margin-bottom: 20px;
+}
 
+.test-notification a {
+  color: #5865F2;
+  text-decoration: none;
+}
+
+
+
+/* Classe para o botao de limpar */
+
+/* From Uiverse.io by cssbuttons-io */ 
+.noselect {
+ width: 110px;
+ height: 40px;
+ cursor: pointer;
+ display: flex;
+ align-items: center;
+ background: red;
+ border: none;
+ box-shadow: 1px 1px 3px rgba(0,0,0,0.15);
+ background: #e62222;
+ font-family: 'Poppins', sans-serif;
+}
+
+.noselect, .noselect span {
+ transition: 200ms;
+}
+
+.noselect .text {
+ transform: translateX(20px);
+ color: white;
+ font-weight: bold;
+}
+
+.noselect .icon {
+ position: absolute;
+ background-color: #bd2626;
+ transform: translateX(80px);
+ height: 40px;
+ width: 40px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+
+.noselect svg {
+ width: 15px;
+ fill: #eee;
+}
+
+.noselect:hover {
+ background: #ff3636;
+}
+
+.noselect:hover .text {
+ color: transparent;
+}
+
+.noselect:hover .icon {
+ width: 110px;
+ border-left: none;
+ transform: translateX(0);
+}
+
+.noselect:focus {
+ outline: none;
+}
+
+.noselect:active .icon svg {
+ transform: scale(0.8);
+}
+
+/* Botao de adcionar paizao */
+/* From Uiverse.io by andrew-demchenk0 */ 
+.button {
+  position: relative;
+  width: 110px;
+  height: 40px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  border: 1px solid #34974d;
+  background-color: #3aa856;
+}
+
+.button, .button__icon, .button__text {
+  transition: all 0.3s;
+}
+
+.button .button__text {
+  transform: translateX(20px);
+  color: #fff;
+  font-weight: 600;
+}
+
+.button .button__icon {
+  position: absolute;
+  transform: translateX(89px);
+  height: 40px;
+  width: 39px;
+  background-color: #34974d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button .svg {
+  width: 30px;
+  stroke: #fff;
+}
+
+.button:hover {
+  background: #34974d;
+}
+
+.button:hover .button__text {
+  color: transparent;
+}
+
+.button:hover .button__icon {
+  width: 148px;
+  transform: translateX(0);
+}
+
+.button:active .button__icon {
+  background-color: #2e8644;
+}
+
+.button:active {
+  border: 1px solid #2e8644;
+}
+
+/* From Uiverse.io by MrD4rio */
+.discord-button {
+  font-family: inherit;
+  font-size: 14px; /* antes 18px */
+  background: linear-gradient(to bottom, #4f4dd9 0%, #2b60aa 100%);
+  color: white;
+  padding: 0.5em 0.8em; /* menor */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 18px; /* proporcional */
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s;
+}
+
+.discord-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.discord-button:active {
+  transform: scale(0.95);
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.discord-button span {
+  display: block;
+  margin-left: 0.3em;
+  transition: all 0.3s;
+}
+
+.discord-button svg {
+  width: 14px; /* menor */
+  height: 14px;
+  fill: white;
+  transition: all 0.3s;
+}
+
+.discord-button .svg-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px; /* menor */
+  height: 22px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.2);
+  margin-right: 0.4em;
+  transition: all 0.3s;
+}
+
+.discord-button:hover .svg-wrapper {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.discord-button:hover svg {
+  transform: rotate(360deg);
+}
